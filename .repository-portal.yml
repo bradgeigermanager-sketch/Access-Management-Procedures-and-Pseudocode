@@ -1,0 +1,29 @@
+version: 1
+repository: bradgeigermanager-sketch/Access-Management-Procedures-and-Pseudocode
+title: Access Management Procedures and Pseudocode
+description: Generalized procedures for scope-based authorization and retrieval from pre-classified, pre-analyzed datasets, including English and Chinese source documents.
+welcome: This portal preserves the original procedural documents and provides a navigable reading layer. The examples are conceptual pseudocode, not a deployed authorization system or a substitute for policy review.
+start_here:
+  - README.md
+  - Management_of_Access_to_Pre-Classified_and_Pre-Analyzed_Datasets.txt
+  - 泛化伪过程：无前置知识的范围式数据访问.txt
+sections:
+  - id: overview
+    title: Project overview
+    include: [README.md]
+  - id: scope-based-access
+    title: Scope-based data access
+    include: [Management_of_Access_to_Pre-Classified_and_Pre-Analyzed_Datasets.txt]
+  - id: multilingual-source
+    title: Chinese-language procedure
+    include: ["泛化伪过程：无前置知识的范围式数据访问.txt"]
+overrides:
+  README.md: {category: overview, tags: [start-here]}
+  Management_of_Access_to_Pre-Classified_and_Pre-Analyzed_Datasets.txt: {category: procedure, tags: [authorization, metadata-index, audit]}
+  "泛化伪过程：无前置知识的范围式数据访问.txt": {category: procedure, tags: [scope-based-access, Chinese-language]}
+exclude:
+  - "**/.env"
+  - "**/*.pem"
+  - "**/*.key"
+  - "**/*credentials*"
+  - "**/*secret*"
